@@ -278,9 +278,9 @@ class LPGCCEngine:
 
         if self.feedback:
             self._set_progress(80)
-        outside_layer = self._make_output_layer('LPGCC_Outside_Reentry', 'LineString', self.line_crs,
+        outside_layer = self._make_output_layer('LPGCC_Outside_Reentry_Error', 'LineString', self.line_crs,
                                                 [('line_id', QVariant.LongLong), ('polygon_id', QVariant.LongLong), ('length_m', QVariant.Double)])
-        dangle_layer = self._make_output_layer('LPGCC_Dangle', 'Point', self.line_crs,
+        dangle_layer = self._make_output_layer('LPGCC_Dangle_Error', 'Point', self.line_crs,
                                                [('line_id', QVariant.LongLong), ('polygon_id', QVariant.LongLong), ('endpoint', QVariant.String)])
         self._write_outputs(outside_layer, outside_results, 'outside')
         self._write_outputs(dangle_layer, dangle_results, 'dangle')
