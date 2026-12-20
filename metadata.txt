@@ -1,0 +1,16 @@
+[general]
+name=Line-Polygon Geometry Consistency Checker
+qgisMinimumVersion=3.28
+version=0.1.3
+author=Suryanto
+email=geoscicorner@gmail.com
+description=Checks geometric consistency between line and polygon layers, including outside-re-entry segments and dangling endpoints.
+about=Line-Polygon Geometry Consistency Checker (LPGCC) is a QGIS plugin for identifying selected geometric consistency issues between line and polygon features. It supports projected metric working coordinates, automatic UTM selection when needed, and temporary memory outputs.
+category=Vector
+icon=icon.svg
+homepage=https://github.com/geoscicorner-project/LinePolygonGeometryConsistencyChecker
+tracker=https://github.com/geoscicorner-project/LinePolygonGeometryConsistencyChecker/issues
+repository=https://github.com/geoscicorner-project/LinePolygonGeometryConsistencyChecker
+tags=line,polygon,geometry,topology,quality-control,validation
+experimental=False
+deprecated=False
